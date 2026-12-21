@@ -1,0 +1,36 @@
+罗德岛剖面桌宠（Rhodes Island Pet）代码许可
+
+Copyright (c) 2026 罗德岛剖面桌宠的作者。保留所有权利。
+
+本软件可以免费下载，在你自己的电脑上个人使用。除此之外，未经作者书面许可，不得：
+
+1. 复制、修改、改编、翻译本软件的代码，或把其中任何部分用到别的项目里；
+2. 再分发、转载、出售本软件或它的代码（包括修改过的版本）；
+3. 用本软件的代码训练、微调或评测人工智能模型，或把它交给 AI 工具作为检索、改写、生成的素材；
+4. 反编译、还原被压缩的代码，或以其他方式反向工程，法律明确允许的情况除外。
+
+app/native/ 里的 C# 源码公开，是为了让你检查活动感知做了什么；同样适用上面的限制。
+作者自己画的美术另按 CC BY-NC 4.0 授权，见「许可.md」。第三方组件按各自的许可，见「第三方许可.md」。
+
+本软件按「现状」提供，不附带任何明示或暗示的担保。因使用本软件造成的任何损失，作者不承担责任。
+
+---
+
+English summary
+
+Copyright (c) 2026 the author of Rhodes Island Pet. All rights reserved.
+
+You may download this software for free and use it on your own computer for personal use.
+Without the author's written permission you may not: copy, modify, adapt or translate the code,
+or reuse any part of it in other projects; redistribute, re-upload or sell the software or its
+code (modified or not); use the code to train, fine-tune or evaluate AI models, or feed it to AI
+tools as material for retrieval, rewriting or generation; decompile, de-minify or otherwise
+reverse engineer it, except where the law expressly allows.
+
+The C# sources in app/native/ are published so you can check what activity sensing does; the
+restrictions above still apply. The author's own artwork is licensed separately under CC BY-NC 4.0
+(see 许可.md). Third-party components keep their own licenses (see 第三方许可.md).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT
+SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE
+OR ITS USE.
